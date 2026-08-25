@@ -1,3 +1,5 @@
+
+
 #python爬取QQ音乐某个歌手的全部专辑歌词并生成文字云图片
 > 背景:最近因为看到了一个分析民谣歌手唱了什么而印发的思考,准备慢慢的也做一个类似的分析,实践一下自己的想法.
 
@@ -59,7 +61,7 @@ albums = searchObj.group(1)
 	![image](https://github.com/fantasysea/jaychou/raw/master/pics/songid.png)
 	我们研究了发现这几个字段比较有用
 	> songmid用来拼接歌曲的详情页  'https://y.qq.com/portal/album/'+songmid+'.html'
-	> songmid用来拼接歌曲的歌词url
+	> songid用来拼接歌曲的歌词url
 	`https://c.y.qq.com/lyric/fcgi-bin/fcg_query_lyric.fcg?nobase64=1&callback=jsonp1&g_tk=1171713782&jsonpCallback=jsonp1&loginUin=261696254&hostUin=0&format=jsonp&inCharset=utf8&outCharset=utf-8&notice=0&platform=yqq&needNewCode=0&musicid='+str(songid)
     `
 	> songname和albumname用来保存歌词到本地的时候命名文件
@@ -78,6 +80,3 @@ albums = searchObj.group(1)
 	![image](https://github.com/fantasysea/jaychou/raw/master/pics/songs.png)
 	6. 最后获取本地的所有歌词,清洗干净那些特殊字符,然后用jieba分一下词,最后通过WordCloud输出一下.
 	7. 最终会再本地生成一个文字云
-	
-	
-	
